@@ -5,8 +5,9 @@ const eventsData = [
   { year: "2019", title: "Realizing the limitations of web builders", desc: "In 2019, I realized the limitations of web builders and decided to dive deeper into front-end web development.", img: "./src/vatska_2021.png" },
   { year: "2025", title: "Docker, Websocket and SQLite", desc: "In 2025, I had the opportunity to work with Docker, Websocket and SQLite.", img: "./src/TicTacToe.png" },
   { year: "2021-Present", title: "Renovation and Maintenance of Vatska.com", desc: "Since 2021-Present, I spearheaded the initial renovation and the ongoing maintenance of Vatska Company Limited's website.", img: "./src/vatska_com.png" },
+  { year: "2026", title: "2nd complete renovation of the vatska.com", desc: "Updated the website with a more robust and modular design, using frameworks such as React. Encouraging component reusability.", img: "./src/vatska_2026.png" }
 ];
-  
+
 // 1.1 resizing the image to fit the container
 
 eventsData[0].style = "width: 100%; height: auto; object-fit: cover;";
@@ -54,8 +55,8 @@ function goToEvent(index) {
 dots.forEach((dot) => {
   dot.addEventListener('click', (e) => {
     // Stop auto-play if the user clicks manually
-    clearInterval(playInterval); 
-    
+    clearInterval(playInterval);
+
     // Get the index number from the HTML 'data-index' attribute
     const clickedIndex = parseInt(e.target.getAttribute('data-index'));
     goToEvent(clickedIndex);
@@ -66,7 +67,7 @@ dots.forEach((dot) => {
 playBtn.addEventListener('click', () => {
   // Clear any existing intervals so they don't overlap
   clearInterval(playInterval);
-  
+
   // If we are already at the end, start over before playing
   if (currentIndex === dots.length - 1) {
     goToEvent(0);
